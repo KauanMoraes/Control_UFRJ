@@ -1,2 +1,4 @@
-# Robotica
-Repositório para trabalho da disciplina Robótica de engenharia de controle na UFRJ.
+
+Repo de trabalhos realizados nas disciplinas de Engenharia de Controle cursadas na UFRJ.
+
+Cada disciplina tem uma branch.
